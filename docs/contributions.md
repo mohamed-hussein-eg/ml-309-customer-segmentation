@@ -5,7 +5,7 @@ One notebook per member. Each member uploads their own file through a fork, a br
 | # | Member | Student ID | Part | File | Cover-sheet items owned |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Mohamed Hussein Gomaa Hussein | 931260079 | Part 6 — Model evaluation, GUI and MiniBatch K-Means | `notebooks/part-6-evaluation-gui-minibatch.ipynb` | 6 Evaluation using the right metrics (3) · 4 Training, MiniBatch K-Means (6) · B1 Newer model versions (+3) · B2 GUI (+2) |
-| 2 | Mohamed Essam Sadek Abdelhamid | 931260080 | To be filled by the member | — | — |
+| 2 | Mohamed Essam Sadek Abdelhamid | 931260080 | Part 4 — Pre-processing, scaling and Gaussian Mixture | `notebooks/part-4-preprocessing-scaling-gmm.ipynb` | Data cleaning and pre-processing (6) · 4 Training, Gaussian Mixture (6) |
 | 3 | Abdullah Hamada Thabet Ahmed | 931240206 | To be filled by the member | — | — |
 | 4 | Abdelaziz Ahmed Aziz Sanousi | 931240204 | To be filled by the member | — | — |
 | 5 | Basant Saleh Abdelsayed Riyad | 931240084 | To be filled by the member | — | — |
