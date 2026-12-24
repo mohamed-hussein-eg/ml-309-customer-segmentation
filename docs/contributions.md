@@ -6,7 +6,7 @@ One notebook per member. Each member uploads their own file through a fork, a br
 | --- | --- | --- | --- | --- |
 | 1 | Mohamed Hussein Gomaa Hussein | Part 6 — Model evaluation, GUI and MiniBatch K-Means | `notebooks/part-6-evaluation-gui-minibatch.ipynb` | 6 Evaluation using the right metrics (3) · 4 Training, MiniBatch K-Means (6) · B1 Newer model versions (+3) · B2 GUI (+2) |
 | 2 | Mohamed Essam Sadek Abdelhamid | To be filled by the member | — | — |
-| 3 | Abdullah Hamada Thabet Ahmed | To be filled by the member | — | — |
+| 3 | Abdullah Hamada Thabet Ahmed | Part 2 — Data cleaning and Agglomerative clustering | `notebooks/part-2-data-cleaning-agglomerative.ipynb` | Data cleaning and pre-processing (6) · 2 Training, Agglomerative (6) |
 | 4 | Abdelaziz Ahmed Aziz Sanousi | To be filled by the member | — | — |
 | 5 | Basant Saleh Abdelsayed Riyad | To be filled by the member | — | — |
 | 6 | Mariam Mohamed Mahmoud Mohamed | To be filled by the member | — | — |
